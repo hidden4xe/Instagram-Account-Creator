@@ -1,8 +1,7 @@
-# Instagram-Account-Creator
 
-Instagram Account Creator
+# Instagram Account Creator
 
-Features
+# Features
 
 - Web API (email, phone)
 - Mobil API (email, phone)
