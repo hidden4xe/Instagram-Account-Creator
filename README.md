@@ -7,6 +7,7 @@
 - Mobil API (email, phone)
 - APP API (being developed)
 - __dyn  __csr  __hsdp  __hblp  __sjsp (encode/decode)
+- Real Device TLS (HTTP/2 · HTTP/3)
 
 Telegram: <a href="https://t.me/hiddenexe">@hiddenexe</a>
 
